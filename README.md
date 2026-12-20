@@ -8,7 +8,7 @@
 | 04 | Auditoria de autenticação FTP com Medusa | Concluído |
 | 05 | Experimento com DVWA | Concluído |
 | 06 | Estudo de password spraying em SMB | Concluído |
-| 07 | Análise de riscos e mitigações | Pendente |
+| 07 | Análise de riscos e mitigações | Concluído |
 
 ### Documentação
 
@@ -18,4 +18,4 @@
 - [Experimento com DVWA](docs/04-dvwa.md)
 - [Auditoria de autenticação FTP com Medusa](docs/05-medusa-ftp.md)
 - [Auditoria de autenticação SMB](docs/06-password-spraying-smb.md)
-
+- [Análise de riscos e mitigações](docs/07-analise-riscos-mitigacoes.md)
