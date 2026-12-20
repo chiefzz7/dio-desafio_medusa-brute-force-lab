@@ -5,8 +5,8 @@
 | 01 | Reconhecimento inicial com Nmap | Concluído |
 | 02 | Identificação de versões dos serviços | Concluído |
 | 03 | Preparação da auditoria FTP e wordlists | Concluído |
-| 04 | Auditoria de autenticação FTP com Medusa | Pendente |
-| 05 | Experimento com DVWA | Pendente |
+| 04 | Auditoria de autenticação FTP com Medusa | Concluído |
+| 05 | Experimento com DVWA | Concluído |
 | 06 | Estudo de password spraying em SMB | Pendente |
 | 07 | Análise de riscos e mitigações | Pendente |
 
