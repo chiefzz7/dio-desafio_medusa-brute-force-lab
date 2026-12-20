@@ -1,10 +1,17 @@
+## Progresso do Laboratório
+
 | Etapa | Atividade | Status |
 |---|---|---|
 | 01 | Reconhecimento inicial com Nmap | Concluído |
 | 02 | Identificação de versões dos serviços | Concluído |
-| 03 | Experimento de autenticação FTP | Pendente |
-| 04 | Experimento com DVWA | Pendente |
-| 05 | Estudo de password spraying em SMB | Pendente |
-| 06 | Análise de riscos e mitigações | Pendente |
+| 03 | Preparação da auditoria FTP e wordlists | Concluído |
+| 04 | Auditoria de autenticação FTP com Medusa | Pendente |
+| 05 | Experimento com DVWA | Pendente |
+| 06 | Estudo de password spraying em SMB | Pendente |
+| 07 | Análise de riscos e mitigações | Pendente |
 
-Documentação: [`docs/02-identificacao-versoes.md`](docs/02-identificacao-versoes.md).
+### Documentação
+
+- [Reconhecimento inicial](docs/01-reconhecimento.md)
+- [Identificação de versões](docs/02-identificacao-versoes.md)
+- [Preparação da auditoria FTP](docs/03-auditoria-ftp.md)
